@@ -5,7 +5,6 @@ __pycache__/
 .env
 .ipynb_checkpoints/
 *.log
-data/
 *.parquet
 .DS_Store
 Thumbs.db
